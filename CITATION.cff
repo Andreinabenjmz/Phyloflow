@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: "Bendayan"
+    given-names: "Andreina"
+title: "Phyloflow: Automated phylogenetic workflow"
+version: 1.0.0
+date-released: 2026-12-04
+url: "https://github.com/Andreinabenjmz/Phyloflow"
+repository-code: "https://github.com/Andreinabenjmz/Phyloflow"
+abstract: "A custom automated pipeline for phylogenetic tree construction and phylogenetic placement using MAFFT, RAxML, and pplacer."
+license: MIT
