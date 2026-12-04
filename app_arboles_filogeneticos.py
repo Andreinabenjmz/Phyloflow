@@ -10,7 +10,7 @@ Modos:
   3. Multigen (MLSA): alinea cada gen, concatena y corre IQ-TREE 2 (-p)
      o RAxML particionado (-q)
 
-Ejecutar con:  streamlit run app_arboles_filogeneticos.py
+Ejecutar con: streamlit run app_phyloflow.py
 """
 
 import io
@@ -37,13 +37,14 @@ if platform.system() == "Windows":
 # ---------------------------------------------------------------------------
 # Configuración de página
 # ---------------------------------------------------------------------------
+
 st.set_page_config(
-    page_title="Árboles filogenéticos bacterianos",
+    page_title="PhyloFlow — Árboles filogenéticos bacterianos",
     page_icon="🧬",
     layout="wide",
 )
 
-st.title("🧬 Árboles filogenéticos bacterianos (MAFFT + IQ-TREE 2 / RAxML)")
+st.title("🧬 PhyloFlow — Árboles filogenéticos bacterianos (MAFFT + IQ-TREE 2 / RAxML)")
 st.caption(
     "Un gen con pplacer · un gen simple · o multigen concatenado (MLSA) particionado"
 )
