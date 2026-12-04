@@ -1,0 +1,8 @@
+# Paquetes apt para Streamlit Community Cloud (modos "Un gen" y "Multigen")
+# El pipeline completo (pplacer/taxit/guppy) no está disponible vía apt: ejecútalo en local/WSL.
+mafft
+raxml
+# IQ-TREE 2: el paquete apt (Debian/Ubuntu) instala el binario como "iqtree".
+# En la barra lateral, escribe "iqtree" en el campo del ejecutable
+# (por defecto viene "iqtree2", que es como lo llaman bioconda y la descarga oficial).
+iqtree

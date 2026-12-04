@@ -1,0 +1,9 @@
+# Dependencias de Python para app_arboles_filogeneticos.py
+streamlit>=1.30
+biopython>=1.81
+matplotlib>=3.7
+
+# Nota: además necesitas instalar en el sistema (Ubuntu):
+#   sudo apt install mafft raxml iqtree   # el binario apt se llama 'iqtree'
+#   conda install -c bioconda mafft raxml iqtree taxtastic pplacer   # aquí el binario es 'iqtree2'
+# (taxit viene con taxtastic; guppy se incluye con pplacer)
