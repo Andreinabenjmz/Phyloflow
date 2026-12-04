@@ -80,7 +80,7 @@ Open your Linux/WSL terminal and run these **4 commands**, one at a time:
 
 ```bash
 # 1. Download the code
-git clone https://github.com/Andreinabenjmz/arboles-filogeneticos.git
+git clone https://github.com/Andreinabenjmz/Phyloflow.git
 
 # 2. Enter the folder
 cd arboles-filogeneticos
@@ -113,7 +113,7 @@ Every time you want to use the app, you only need **2 commands**:
 
 ```bash
 conda activate filogenia                          # skip if already active
-streamlit run app_arboles_filogeneticos.py
+streamlit run app_phyloflow.py
 ```
 
 Then open your browser at **http://localhost:8501**
@@ -251,7 +251,7 @@ Ejecuta estos **4 comandos**, uno por uno:
 
 ```bash
 # 1. Descargar el código
-git clone https://github.com/Andreinabenjmz/arboles-filogeneticos.git
+git clone https://github.com/Andreinabenjmz/Phyloflow.git
 
 # 2. Entrar a la carpeta
 cd arboles-filogeneticos
@@ -276,7 +276,7 @@ Cada vez que quieras usarla, solo **2 comandos**:
 
 ```bash
 conda activate filogenia
-streamlit run app_arboles_filogeneticos.py
+streamlit run app_phyloflow.py
 ```
 
 Abre **http://localhost:8501** en tu navegador (en WSL, el navegador normal de Windows).
