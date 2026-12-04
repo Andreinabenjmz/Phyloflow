@@ -1,4 +1,4 @@
-# Dependencias de Python para app_arboles_filogeneticos.py
+# Dependencias de Python para app_phyloflow.py
 streamlit>=1.30
 biopython>=1.81
 matplotlib>=3.7
